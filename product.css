@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(30, 38%, 92%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.card {
+    display: flex;
+    width: 50vw;
+    height: 60vh;
+    font-size: 1.3vw;
+}
+
+.card .img img {
+    width: 22vw;
+    height: 60vh;
+    border-radius: 1vw 0 0 1vw;
+}   
+
+.card .text {
+    background-color: white;
+    width: 22vw;
+    padding: 2vw;
+    border-radius: 0 1vw 1vw 0;
+}
+
+.card .text h2 {
+    font-size: 2.5vw;
+}
+
+.card .text #cost {
+    gap: 1vw;
+    display: flex;
+}
+
+.card .text #cost p {
+    text-decoration: line-through;
+    margin-top: .5vw;
+}
+
+.card .text span {
+    color: greenyellow;
+    font-size: 2.5vw;
+}
+
+button {
+    background-color: rgb(19, 91, 19);
+    width: 15vw;
+    height: 5vh;
+    border-radius: .5vw;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1vw;
+}
+
+button p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.1vw;
+    color: white;
+}
+
+@media (max-width : 820px) {
+    body {
+        align-items: start;
+        justify-content: start;
+        padding: 2vw;
+        gap: 0;
+    }
+    .card {
+        flex-direction: column;
+        font-size: 4vw;
+    }
+
+    .card .img {
+        background-image: url(../images/image-product-mobile.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position-y: 40%;
+        width: 95vw;
+        height: 40vh;
+        border-radius: 1vw 1vw 0 0;
+    }
+
+    .card .img img {
+        opacity: 0;
+    }
+
+    .card .text {
+        width: 95vw;
+        height: 60vh;
+        border-radius: 0 0 1vw 1vw;
+        align-items: center;
+        padding-bottom: 2vw;
+    }
+
+    .card .text h2 {
+        font-size: 7vw;
+    }
+
+    .card .text span {
+        font-size: 5vw;
+    }
+
+    button {
+        width: 40vw;
+    }
+
+    button p {
+        font-size: 2.5vw;
+    }
+}
